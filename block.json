@@ -1,0 +1,27 @@
+{
+  "apiVersion": 2,
+  "name": "plb/post-list",
+  "title": "Post List Custom",
+  "category": "widgets",
+  "icon": "list-view",
+  "description": "Displays a list of recent posts.",
+  "attributes": {
+    "postsToShow": {
+      "type": "number",
+      "default": 5
+    },
+     "eventStartDate": {
+        "type": "string",
+        "default": ""
+    },
+    "eventEndDate": {
+        "type": "string",
+        "default": ""
+    },
+    "difficultyFilter": {
+    "type": "string",
+    "default": "all"
+  }
+  },
+  "editorScript": "plb-post-list-editor"
+}
